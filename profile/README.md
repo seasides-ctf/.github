@@ -1,8 +1,6 @@
 <div align="center">
 
-# 🌊 Seasides CTF
-
-### India's Most Loved FREE Cybersecurity Conference
+![Seasides CTF Header](../img/seasides_header%20image.png)
 
 [![Website](https://img.shields.io/badge/Website-seasides.net-0066cc?style=for-the-badge)](https://www.seasides.net)
 [![Twitter](https://img.shields.io/badge/Twitter-@seasides%5Fconf-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/seasides_conf)
